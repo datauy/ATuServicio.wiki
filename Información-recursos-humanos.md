@@ -1,5 +1,5 @@
 # Sobre estos datos:
-La gráfica refleja las cantidades de personal disponible según sus colores correspondientes. A mayor cantidad de íconos coloreados, mayor cantidad de personal, siendo todos los íconos coloreados equivalente a la suma del número máximo de todo el personal disponible en cada categoría.
+La gráfica refleja las cantidades de personal disponible según sus colores correspondientes. A mayor cantidad de íconos coloreados, mayor cantidad de personal, siendo todos los íconos coloreados equivalente a la suma del número de cada categoría del prestador que suma más personal disponible.
 * **Médicos generales**: Cargos de médicos generales en policlínica cada 10.000 usuarios mayores de 14 años.
 * **Médicos de familia**: Cargos de médicos de familia en policlínica cada 10.000 usuarios.
 * **Pediatras**: Cargos de médicos pediatras en policlínica cada 10.000 usuarios menores de 14 años".
