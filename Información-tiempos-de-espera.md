@@ -1,5 +1,5 @@
 # Sobre estos datos
-La gráfica refleja los distintos tiempos de espera promedio según sus colores correspondientes. A mayor cantidad de íconos coloreados, mayor tiempo de espera, siendo todos los íconos coloreados equivalente a la suma del número máximo de todos los tiempos de espera en cada categoría.
+La gráfica refleja los distintos tiempos de espera promedio según sus colores correspondientes. A mayor cantidad de íconos coloreados, mayor tiempo de espera, siendo todos los íconos coloreados equivalente al número resultante de la suma de todos los tiempos de espera del prestador con mayores tiempos de espera.
 * **En todos los casos**: Diferencia entre la fecha de solicitud de la cita y la fecha de la cita médica otorgada, exceptuando aquellos casos en que exista alguna de las circunstancias especiales.
 
 ***
